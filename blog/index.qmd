@@ -65,7 +65,6 @@ knitr::opts_chunk$set(message = FALSE,
 
 1. [Hướng dẫn vẽ sơ đồ Gantt](https://thongkevavedothi.com/blog/huong-dan-ve-so-do-gantt/huong-dan-ve-so-do-gantt.html)
 
-
 # 4. Các chủ đề khác
 
 1. [Con người, cộng đồng, công ty đào tạo và sử dụng R](https://thongkevavedothi.com/blog/cong-dong-su-dung-r/)

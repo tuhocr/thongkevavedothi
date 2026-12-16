@@ -36,7 +36,7 @@
 
   *  Kỹ thuật phân tích biến định tính bằng package compareGroups. Kiểm định Chi-squared cho hai biến phân loại. Cách tính các chỉ số OR, RR và các lưu ý đối chiếu công thức tính thủ công và sử dụng package.
   
-- **Session 9** [FB](https://www.facebook.com/groups/tuhocr/posts/1808532106886159/) 
+- **Session 9** [FB](https://www.facebook.com/groups/tuhocr/posts/1808532106886159/) | [YouTube](https://youtu.be/9HGgEvvQGLg)
 
   * Quy trình xây dựng mô hình hồi quy logistic và đánh giá các kết quả thường gặp như OR thô (raw), OR đơn biến (crude OR), OR hiệu chỉnh (adjusted). Cách vẽ đường ROC để tính AUC và tìm ngưỡng threshold. Cách tìm điểm cut-off cho các biến tiên lượng.
 
