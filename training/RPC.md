@@ -2,6 +2,10 @@
 
 [**Nội dung chương trình theo dòng thời gian.**]{style="color:red"}
 
+## K4-RPC [24/2/2027 – 19/3/2027] [**[khóa mới]**]{style="color:red"}
+
+* Nội dung khóa này tiếp tục cập nhật các lệnh R cơ bản theo nội dung sau và lồng ghép các kỹ thuật phân tích trên case study các ngành y dược và sinh học. Đăng ký khóa học theo hướng dẫn ở link này <https://www.tuhocr.com/r-basics>
+
 ## K3-RPC [11/11/2026 – 4/12/2026] [record](https://class.tuhocr.com/k3-rpc/)
 
 * Nội dung khóa K3-RPC (8 buổi) tiếp tục làm rõ các lệnh R cơ bản, và sử dụng dataset [tỷ lệ sinh sản](https://tuhocr.github.io/homework/bai-tap-clean-du-lieu-tfr.html) để làm bài tập minh họa cách sử dụng R để xử lý dữ liệu.

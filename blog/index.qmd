@@ -43,15 +43,37 @@ knitr::opts_chunk$set(message = FALSE,
 
 2. [Chữ cái Hy Lạp](https://web.mit.edu/jmorzins/www/greek-alphabet.html) | [Wikipedia](https://en.wikipedia.org/wiki/Greek_alphabet)
 
-2. [Học ngôn ngữ Hy Lạp](https://www.ibiblio.org/koine/)
+3. [Học ngôn ngữ Hy Lạp](https://www.ibiblio.org/koine/)
 
 ## 2. Chủ đề thống kê
 
-### 2.1 Các dạng phân phối thường gặp {#distribution}
+### 2.1 Lý thuyết xác suất {#probability}
+
+1. [Mô phỏng tung xúc xắc](https://thongkevavedothi.com/blog/xac-suat-va-thong-ke/xacsuat.html)
+
+2. [Tung đồng xu](https://thongkevavedothi.com/blog/xac-suat-va-thong-ke/tungdongxu.html)
+
+3. [Công thức tính trung bình | Measures of Central Tendency](https://thongkevavedothi.com/blog/xac-suat-va-thong-ke/mean.html)
+
+### 2.2 Các dạng phân phối thường gặp {#distribution}
 
 1. [Tổng quan các loại phân phối dữ liệu](https://probabilityplayground.com/)
 
 2. [Danh sách các phân phối thường gặp](https://distribution-explorer.github.io/)
+
+3. [Cách tính khoảng tin cậy](https://thongkevavedothi.com/blog/xac-suat-va-thong-ke/cach_tinh_khoang_tin_cay.html)
+
+### 2.3 Hypothesis testing {#hypothesis_testing}
+
+1. [Kiểm định thống kê so sánh giữa các nhóm](https://thongkevavedothi.com/blog/xac-suat-va-thong-ke/compare_test.html)
+
+2. [Hướng dẫn phân tích Before-After | Repeated measures](https://thongkevavedothi.com/blog/xac-suat-va-thong-ke/paired_samples.html)
+
+### 2.4 Phân tích hồi quy {#regression_model}
+
+1. [Quy trình phân tích hồi quy đa biến | K1-STAT](https://thongkevavedothi.com/blog/xac-suat-va-thong-ke/K1_STAT_multiple_regression.html)
+
+2. [Quy trình phân tích hồi quy logistic đa biến | K1-STAT](https://thongkevavedothi.com/blog/xac-suat-va-thong-ke/K1_STAT_logistic_regression.html)
 
 ## 3. Chủ đề trực quan hóa dữ liệu
 
@@ -64,6 +86,8 @@ knitr::opts_chunk$set(message = FALSE,
 ### 3.2 Vẽ đồ thị
 
 1. [Hướng dẫn vẽ sơ đồ Gantt](https://thongkevavedothi.com/blog/huong-dan-ve-so-do-gantt/huong-dan-ve-so-do-gantt.html)
+
+2. [Hướng dẫn vẽ heatmap](https://thongkevavedothi.com/blog/xac-suat-va-thong-ke/huong-dan-ve-heatmap.html)
 
 # 4. Các chủ đề khác
 
