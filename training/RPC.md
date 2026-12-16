@@ -2,6 +2,16 @@
 
 [**Nội dung chương trình theo dòng thời gian.**]{style="color:red"}
 
+## K3-RPC [11/11/2026 – 4/12/2026] [record](https://class.tuhocr.com/k3-rpc/)
+
+* Nội dung khóa K3-RPC (8 buổi) tiếp tục làm rõ các lệnh R cơ bản, và sử dụng dataset [tỷ lệ sinh sản](https://tuhocr.github.io/homework/bai-tap-clean-du-lieu-tfr.html) để làm bài tập minh họa cách sử dụng R để xử lý dữ liệu.
+
+* Hướng dẫn cách dùng lệnh for-loop để xử lý dữ liệu thực tế từ trang <https://geofactbook.com/>
+
+* Chuyên đề này mình lồng ghép hai cách tư duy coding thủ công và vibe coding, để làm rõ khi nào nên tự code tay, khi nào có thể nhờ AI gợi ý code. Đối với các câu lệnh phức tạp ta sẽ chia chẻ vấn đề ra nhiều phần nhỏ hơn và code dần, hoặc đóng gói vấn đề để hỏi AI hoặc outsource anh em chuyên mảng đó để hỗ trợ.
+  
+---
+
 ## K2-RPC [31/7/2026 – 22/8/2026] [record](https://class.tuhocr.com/k2-rpc/)
 
 - **Session 1 (T6 ngày 31/7/2026)** [FB](https://www.facebook.com/groups/tuhocr/posts/1706778977061473/?__cft__[0]=AZYQZyQ8d20TZIWEdbq65cE33nN0de-XqQ_4b6JRFAyHNIvEvJEck3-8Fp1RLI1Q1SVAOlHIlT_jfnGb4YsPFVcV5c4nhN9rlMja77CUt7JnxEE-uau68JqX80bd6m8qSPMsfqTrlcILyELf3FCNIyclrYFc1GklnpoJX_mSVlb3B-FnPIqLBtaOYRLNLU3wBAZIN9Eaqv2ZJTI9fJEa5Rka&__tn__=%2CO%2CP-R)
